@@ -52,9 +52,44 @@
       <article class="experience-layout">
         <div class="role-sidebar"><div class="company-logo" aria-hidden="true">k<span>.</span></div><p class="role-date">JUL 2026 — NOV 2026</p><h3>Software<br />Developer Intern</h3><p class="company">Kodemelon Technologies</p><p class="role-context">Multi-tenant School ERP</p><div class="stack"><span>TypeScript</span><span>Express.js</span><span>Prisma</span><span>PostgreSQL</span><span>React</span></div></div>
         <div class="role-content">
-          <p class="role-summary">Developed backend workflows for a multi-tenant School ERP, with a focus on secure access, efficient APIs, and a complete examination lifecycle across the frontend and backend.</p>
+          <p class="role-summary">Developed workflows for a multi-tenant School ERP across examinations, timetable scheduling, salary configuration, fee collection, and expense management, supported by secure access and efficient APIs.</p>
           <div class="exam-feature"><div class="feature-topline"><span class="feature-icon" aria-hidden="true">▤</span><p>FEATURED CONTRIBUTION</p><span class="feature-tag">Examination module</span></div><h3>From exam setup to<br />published results.</h3><p>Designed the exam module to connect configuration, controlled marks entry, and result processing in one consistent workflow.</p>
             <ol class="exam-workflow"><li><span>01</span><div><h4>Configure &amp; assign</h4><p>Exam types, class and section assignments, subject-wise theory/practical marks, passing thresholds, and configurable grade scales.</p></div></li><li><span>02</span><div><h4>Capture &amp; validate</h4><p>Teacher-specific marks-entry permissions, bulk marks entry, draft/submitted states, absent and exempt handling, and validation before results can be generated.</p></div></li><li><span>03</span><div><h4>Process &amp; publish</h4><p>Batch-based background result generation, progress dashboards, targeted retries for failed records, finalization and publishing, plus printable student report cards.</p></div></li></ol>
+          </div>
+          <div class="module-details" aria-label="Additional internship contributions">
+            <p class="module-intro">MORE MODULES I WORKED ON <span>Open a module to explore the details</span></p>
+            <details class="module-feature">
+              <summary><span class="module-number">02</span><span class="module-summary"><span class="module-tag">Timetable architecture</span><strong>Scheduling with checks and a revision trail.</strong></span><span class="module-toggle" aria-hidden="true">+</span></summary>
+              <div class="module-body"><p>Designed a scheduling workflow around reusable period slots, school-specific configurations, and controlled timetable changes.</p><ol class="exam-workflow">
+                <li><span>01</span><div><h4>Configure the schedule</h4><p>Organized timetables by academic year, class, section, and period slot, with teacher–subject mappings and room-type/capacity checks.</p></div></li>
+                <li><span>02</span><div><h4>Detect scheduling conflicts</h4><p>Checked duplicate assignments and teacher time overlaps, with validation feedback before schedules are activated or published.</p></div></li>
+                <li><span>03</span><div><h4>Manage versions &amp; visibility</h4><p>Supported draft cloning, review and publishing workflows, version comparisons, and audit logs, with teacher/class views that account for holidays and substitutions.</p></div></li>
+              </ol></div>
+            </details>
+            <details class="module-feature">
+              <summary><span class="module-number">03</span><span class="module-summary"><span class="module-tag">Payroll module</span><strong>Flexible salary structures, traceable revisions.</strong></span><span class="module-toggle" aria-hidden="true">+</span></summary>
+              <div class="module-body"><p>Designed salary configuration and calculation workflows for school staff, backed by reusable earning and deduction components.</p><ol class="exam-workflow">
+                <li><span>01</span><div><h4>Define salary components</h4><p>Configured fixed, percentage-based, and variable components, with a protected Basic Salary component and school-scoped definitions.</p></div></li>
+                <li><span>02</span><div><h4>Calculate &amp; preview</h4><p>Computed earnings, deductions, gross salary, and net pay on the backend, with a preview before saving a staff member’s salary structure.</p></div></li>
+                <li><span>03</span><div><h4>Preserve salary history</h4><p>Stored dated salary revisions, archived the previous active structure within a database transaction, and exposed staff-wise revision history.</p></div></li>
+              </ol></div>
+            </details>
+            <details class="module-feature">
+              <summary><span class="module-number">04</span><span class="module-summary"><span class="module-tag">Fee module</span><strong>From fee setup to a recorded payment.</strong></span><span class="module-toggle" aria-hidden="true">+</span></summary>
+              <div class="module-body"><p>Designed fee workflows connecting configurable structures, background billing, payment allocation, and student balances.</p><ol class="exam-workflow">
+                <li><span>01</span><div><h4>Configure &amp; assign</h4><p>Supported fee components with billing frequencies, due dates, optional items, and late-fee settings, plus bulk student fee assignment with job tracking and retries.</p></div></li>
+                <li><span>02</span><div><h4>Generate &amp; track invoices</h4><p>Automated invoice generation through background batches and scheduled jobs, with progress views, retry workflows, student ledgers, and outstanding-dues tracking.</p></div></li>
+                <li><span>03</span><div><h4>Collect &amp; reconcile</h4><p>Handled partial payments and allocation to the oldest outstanding invoices; created receipts and updated allocations and balances together in a Prisma transaction, with overpayment validation.</p></div></li>
+              </ol></div>
+            </details>
+            <details class="module-feature">
+              <summary><span class="module-number">05</span><span class="module-summary"><span class="module-tag">Expense module</span><strong>A clear trail from claim to payment.</strong></span><span class="module-toggle" aria-hidden="true">+</span></summary>
+              <div class="module-body"><p>Designed expense tracking around structured accounting categories, review steps, and auditable status changes.</p><ol class="exam-workflow">
+                <li><span>01</span><div><h4>Capture &amp; classify</h4><p>Organized expenses by category, ledger, and sub-ledger, with vendor details and supporting attachments; supported teacher claims and accountant review.</p></div></li>
+                <li><span>02</span><div><h4>Review &amp; approve</h4><p>Implemented submission, return/revision, approval, and rejection flows, with administrator approval checks and version-based conflict detection for approval decisions.</p></div></li>
+                <li><span>03</span><div><h4>Record &amp; audit</h4><p>Recorded payment details after approval, tracked status transitions in audit trails, and provided dashboards and filtered expense reports.</p></div></li>
+              </ol></div>
+            </details>
           </div>
           <div class="contributions"><div><span aria-hidden="true">↗</span><div><h4>Faster data access</h4><p>Optimized paginated REST APIs, reducing query execution time from 800ms to 150ms.</p></div></div><div><span aria-hidden="true">⌁</span><div><h4>Secure, tenant-aware workflows</h4><p>Implemented authentication, authorization, token-based password recovery, and centralized Super Admin functionality.</p></div></div><div><span aria-hidden="true">↻</span><div><h4>Operational automation</h4><p>Automated fee assignment, invoices, and results through scheduled jobs; designed conflict-aware timetables and financial workflows.</p></div></div></div>
         </div>
